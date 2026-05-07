@@ -1,0 +1,82 @@
+import DashboardLayout from "@/components/layout/DashboardLayout";
+import AllContentClient from "@/components/principal/AllContentClient";
+
+const data = [
+  {
+    id: 1,
+    title: "Math Chapter 1",
+    subject: "Math",
+    status: "pending",
+    teacher: "Udayan",
+    preview: "https://picsum.photos/seed/math/400/300",
+    type: "png",
+    uploadedAt: "2 hours ago",
+    start: "10:00 AM",
+    end: "12:00 PM",
+  },
+  {
+    id: 2,
+    title: "Science Basics",
+    subject: "Science",
+    status: "approved",
+    teacher: "Rahul",
+    preview: "https://picsum.photos/seed/sci/400/300",
+    type: "jpg",
+    uploadedAt: "Yesterday",
+    start: "1:00 PM",
+    end: "3:00 PM",
+  },
+  {
+    id: 3,
+    title: "History Notes",
+    subject: "History",
+    status: "rejected",
+    teacher: "Priya",
+    preview: "https://picsum.photos/seed/hist/400/300",
+    type: "gif",
+    uploadedAt: "2 days ago",
+    start: "4:00 PM",
+    end: "6:00 PM",
+    reason: "Incorrect content formatting",
+  },
+  {
+    id: 4,
+    title: "Geography Map",
+    subject: "Geography",
+    status: "approved",
+    teacher: "Sneha",
+    preview: "https://picsum.photos/seed/geo/400/300",
+    type: "png",
+    uploadedAt: "3 days ago",
+    start: "9:00 AM",
+    end: "11:00 AM",
+  },
+  {
+    id: 5,
+    title: "Biology Diagrams",
+    subject: "Biology",
+    status: "pending",
+    teacher: "Udayan",
+    preview: "https://picsum.photos/seed/bio/400/300",
+    type: "png",
+    uploadedAt: "4 days ago",
+    start: "2:00 PM",
+    end: "4:00 PM",
+  },
+  {
+    id: 6,
+    title: "Physics Laws",
+    subject: "Physics",
+    status: "pending",
+    teacher: "Rahul",
+    preview: "https://picsum.photos/seed/phy/400/300",
+    type: "jpg",
+    uploadedAt: "5 days ago",
+    start: "11:00 AM",
+    end: "1:00 PM",
+  },
+];
+
+export default function AllContentPage() {
+  return <AllContentClient data={data} />;
+}
